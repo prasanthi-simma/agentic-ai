@@ -1,0 +1,55 @@
+LAB NO. 
+PATIENT NAME
+REF. BY DR.
+SAMPLE COLL. AT
+:
+:
+:
+:
+ 2
+MR. KRISHNA MAURYA
+DR. PATIL  M.B.B.S.
+CRYSTAL LAB
+REG DATE        
+SAMPLE DATE 
+REPORT DATE 
+SEX / AGE
+:
+:
+:
+:
+14-Sep-2024  10:51 am
+14-Sep-2024  10:56 am
+09-Dec-2024   2:23 pm
+Male / 23 Years
+REPORT ON BLOOD SUGAR ESTIMATION
+TEST
+FASTING SUGAR
+Blood Sugar
+Urine Sugar
+Urine Acetone
+2 HRS AFTER LUNCH
+Blood Sugar 
+Urine Sugar
+Urine Acetone
+RESULT
+90
+Present (+)
+Present ++
+120
+UNITS
+70 - 110 mg / dl
+70 - 140 mg / dl
+NORMAL VALUES
+70 - 110 mg %
+< 140 mg %
+Absent
+Absent
+Method : GOD - POD Enzymatic
+Test Done on Semi automated analyserMicro Lab RX-50
+Urine Sugar Interpretation:
+Trace    : 0.1   g/dl
++           : 0.25 g/dl
+++         : 0.5   g/dl
++++       : 1.0   g/dl
+++++     : 2.0   g/d
